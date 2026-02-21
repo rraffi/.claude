@@ -12,7 +12,7 @@
           },
           {
             "type": "command",
-            "command": "/Users/riaz.raffi/.claude/scripts/iterm-notify.sh 'Claude Code finished'"
+            "command": "/Users/riaz/.claude/scripts/iterm-notify.sh 'Claude Code finished'"
           }
         ]
       }
@@ -27,7 +27,7 @@
           },
           {
             "type": "command",
-            "command": "/Users/riaz.raffi/.claude/scripts/iterm-notify.sh 'Claude Code needs your input'"
+            "command": "/Users/riaz/.claude/scripts/iterm-notify.sh 'Claude Code needs your input'"
           }
         ]
       }
@@ -35,13 +35,13 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "/Users/riaz.raffi/.claude/scripts/statusline-command.sh"
+    "command": "/Users/riaz/.claude/scripts/statusline-command.sh"
   },
   "enabledPlugins": {
-    "codebase-cleanup@claude-code-workflows": true,
-    "code-review-ai@claude-code-workflows": true,
     "python-development@claude-code-workflows": true,
     "developer-essentials@claude-code-workflows": true,
-    "git-pr-workflows@claude-code-workflows": true
+    "git-pr-workflows@claude-code-workflows": true,
+    "skill-creator@claude-plugins-official": true,
+    "firecrawl@claude-plugins-official": true
   }
 }

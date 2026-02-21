@@ -20,3 +20,15 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+/backups
+/cache
+/debug
+/.claude
+/file-history
+/ide
+/plugins/cache
+/projects
+/shell-snapshots
+/statsig
+/todos
+/history.jsonl

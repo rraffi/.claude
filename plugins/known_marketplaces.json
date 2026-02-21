@@ -4,15 +4,15 @@
       "source": "github",
       "repo": "wshobson/agents"
     },
-    "installLocation": "/Users/riaz.raffi/.claude/plugins/marketplaces/claude-code-workflows",
-    "lastUpdated": "2025-11-06T22:20:48.913Z"
+    "installLocation": "/Users/riaz/.claude/plugins/marketplaces/claude-code-workflows",
+    "lastUpdated": "2026-02-21T18:16:10.067Z"
   },
   "claude-plugins-official": {
     "source": {
       "source": "github",
       "repo": "anthropics/claude-plugins-official"
     },
-    "installLocation": "/Users/riaz.raffi/.claude/plugins/marketplaces/claude-plugins-official",
-    "lastUpdated": "2026-02-21T17:03:36.088Z"
+    "installLocation": "/Users/riaz/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-02-21T18:33:51.061Z"
   }
 }

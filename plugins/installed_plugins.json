@@ -61,6 +61,26 @@
         "lastUpdated": "2026-02-18T18:40:33.666Z",
         "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
       }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz/.claude/plugins/cache/claude-plugins-official/skill-creator/aa296ec81e8c",
+        "version": "aa296ec81e8c",
+        "installedAt": "2026-02-21T18:16:52.351Z",
+        "lastUpdated": "2026-02-21T18:16:52.351Z",
+        "gitCommitSha": "aa296ec81e8ccb49c9784f167c2c0aa625a86cec"
+      }
+    ],
+    "firecrawl@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz/.claude/plugins/cache/claude-plugins-official/firecrawl/1.0.3",
+        "version": "1.0.3",
+        "installedAt": "2026-02-21T18:25:13.291Z",
+        "lastUpdated": "2026-02-21T18:25:13.291Z",
+        "gitCommitSha": "684b975c8cc6bd0fcfa96f787900bf87fffeef57"
+      }
     ]
   }
 }
