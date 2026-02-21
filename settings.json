@@ -1,0 +1,47 @@
+{
+  "enabledMcpjsonServers": [
+    "atlassian/atlassian-mcp-server"
+  ],
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /System/Library/Sounds/Blow.aiff"
+          },
+          {
+            "type": "command",
+            "command": "/Users/riaz.raffi/.claude/scripts/iterm-notify.sh 'Claude Code finished'"
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /System/Library/Sounds/Glass.aiff"
+          },
+          {
+            "type": "command",
+            "command": "/Users/riaz.raffi/.claude/scripts/iterm-notify.sh 'Claude Code needs your input'"
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "/Users/riaz.raffi/.claude/scripts/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "codebase-cleanup@claude-code-workflows": true,
+    "code-review-ai@claude-code-workflows": true,
+    "python-development@claude-code-workflows": true,
+    "developer-essentials@claude-code-workflows": true,
+    "git-pr-workflows@claude-code-workflows": true
+  }
+}

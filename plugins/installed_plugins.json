@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "plugins": {
+    "codebase-cleanup@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-code-workflows/codebase-cleanup/unknown",
+        "version": "unknown",
+        "installedAt": "2025-11-07T23:14:17.645Z",
+        "lastUpdated": "2025-11-07T23:14:17.645Z",
+        "gitCommitSha": "51c85a89771ef6ae2d7e8996c66c953f741caff4"
+      }
+    ],
+    "code-review-ai@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-code-workflows/code-review-ai/unknown",
+        "version": "unknown",
+        "installedAt": "2025-11-07T23:14:17.645Z",
+        "lastUpdated": "2025-11-07T23:14:17.645Z",
+        "gitCommitSha": "51c85a89771ef6ae2d7e8996c66c953f741caff4"
+      }
+    ],
+    "python-development@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-code-workflows/python-development/unknown",
+        "version": "unknown",
+        "installedAt": "2025-11-07T23:14:17.645Z",
+        "lastUpdated": "2025-11-07T23:14:17.645Z",
+        "gitCommitSha": "51c85a89771ef6ae2d7e8996c66c953f741caff4"
+      }
+    ],
+    "developer-essentials@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-code-workflows/developer-essentials/unknown",
+        "version": "unknown",
+        "installedAt": "2025-11-07T23:14:17.645Z",
+        "lastUpdated": "2025-11-07T23:14:17.645Z",
+        "gitCommitSha": "51c85a89771ef6ae2d7e8996c66c953f741caff4"
+      }
+    ],
+    "git-pr-workflows@claude-code-workflows": [
+      {
+        "scope": "user",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-code-workflows/git-pr-workflows/unknown",
+        "version": "unknown",
+        "installedAt": "2025-11-07T23:20:14.929Z",
+        "lastUpdated": "2025-11-07T23:20:14.929Z",
+        "gitCommitSha": "51c85a89771ef6ae2d7e8996c66c953f741caff4"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "project",
+        "projectPath": "/Users/riaz.raffi/workspace/client-relationship-management",
+        "installPath": "/Users/riaz.raffi/.claude/plugins/cache/claude-plugins-official/playwright/452c38756951",
+        "version": "452c38756951",
+        "installedAt": "2026-02-11T21:21:59.133Z",
+        "lastUpdated": "2026-02-18T18:40:33.666Z",
+        "gitCommitSha": "2cd88e7947b7382e045666abee790c7f55f669f3"
+      }
+    ]
+  }
+}
